@@ -1,2 +1,2 @@
-# random
-randomweb
+# Attendance portal UI demo
+Static HTML, CSS and JavaScript. Open index.html in a browser. For Vercel, upload this directory to a Git repository, import it into Vercel, choose Other as framework preset, leave build command empty and deploy the root directory. No backend, credentials or actual student records. The student work menu and attendance filter are interactive; other navigation is visual only. Unofficial demo branding must remain visible.
